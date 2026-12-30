@@ -2,23 +2,27 @@ Fwiep Station is an early in development fork of Funky Station!
 
 
 
-Contributing
+## Contributing
+
 We welcome everyone to contribute to our fork. Please join our Discord for collaborating!
-We recommend you read the contribution guidelines. Contribution Guidelines
+We recommend you read the contribution guidelines. [Contribution Guidelines](https://docs.spacestation14.com/en/general-development/codebase-info/pull-request-guidelines.html)
 
-Building
-Clone this repo:
+## Building
+
+1. Clone this repo:
+```shell
 git clone https://github.com/Fwiep-Station/Fwiep-Station.git
-
-Go to the project folder and run RUN_THIS.py to initialize the submodules and load the engine:
+```
+2. Go to the project folder and run `RUN_THIS.py` to initialize the submodules and load the engine:
+```shell
 cd space-station-14
 python RUN_THIS.py
+```
+3. Compile the solution:
 
-Compile the solution:
+Build the server using `dotnet build`.
 
-Build the server using dotnet build.
-
-More detailed instructions on building the project.
+[More detailed instructions on building the project.](https://docs.spacestation14.com/en/general-development/setup.html)
 
 
 ##License
