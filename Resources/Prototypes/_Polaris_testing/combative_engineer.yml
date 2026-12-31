@@ -26,12 +26,8 @@
 - type: startingGear
   id: CombativeEngineerGear
   equipment:
-    jumpsuit: FuClothingUniformSecService
-    outerClothing: ClothingOuterArmorBasic
     back: ClothingBackpackSatchelSecurity
-    shoes: ClothingShoesBootsJack
     gloves: ClothingHandsGlovesCombat
-    head: ClothingHeadHatBeretSecurity
     ears: ClothingHeadsetSecurity
     id: CombativeEngineerPDA
     belt: ClothingBeltUtilityEngineering
