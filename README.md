@@ -25,7 +25,7 @@ Build the server using `dotnet build`.
 [More detailed instructions on building the project.](https://docs.spacestation14.com/en/general-development/setup.html)
 
 
-##License
+## License
 This repository is MIT. See LICENSES for a copy of the MIT license.
 
 Most media assets are licensed under CC-BY-SA 3.0 unless stated otherwise. Assets have their license and the copyright in the metadata file. Example.
