@@ -175,6 +175,8 @@ loadout-group-detective-outerclothing = Detective outer clothing
 loadout-group-security-cadet-jumpsuit = Security cadet jumpsuit
 loadout-group-security-star = Security Star
 
+loadout-group-combative-engineer-jumpsuit = Uniform
+
 # Medical
 loadout-group-medical-mask = Medical mask
 

@@ -90,3 +90,27 @@
     sprite: /Textures/Interface/Misc/job_icons.rsi
     state: CombativeEngineer
   jobName: job-name-CombativeEngineer
+
+- type: roleLoadout
+  id: JobCombativeEngineer
+  groups:
+  - SecurityHead
+  - FunkySecurityNeck
+  - CombativeEngineerJumpsuit
+  - SecurityShoes
+  - SecurityOuterClothing
+  - AssistiveItems
+  - SurvivalSecurity
+  - Trinkets
+
+- type: loadoutGroup
+  id: CombativeEngineerJumpsuit
+  name: loadout-group-combative-engineer-jumpsuit
+  loadouts:
+  - FunkySecurityService
+  - FunkySecurityDressPants
+  - FunkySecurityDressSkirt
+  - FunkySecurityDressSkirtStockings
+  - FunkySecurityMessPants
+  - FunkySecurityMessSkirt
+  - FunkySecurityMessSkirtStockings
