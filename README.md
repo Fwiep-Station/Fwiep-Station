@@ -1,6 +1,12 @@
-Fwiep Station is an early in development fork of Funky Station!
+## Fwiep Station
 
+Welcome to Fwiep Station!
 
+Fwiep Station is a community-driven fork of Funky Station, built upon Space Station 14 and powered by RobustToolbox.
+
+Our project is currently in early development. We aim to establish our own identity while expanding upon the gameplay, roleplay opportunities, mechanics, and content provided by our upstream projects.
+
+We welcome players, developers, artists, mappers, and anyone interested in helping shape the future of Fwiep Station.
 
 ## Contributing
 
