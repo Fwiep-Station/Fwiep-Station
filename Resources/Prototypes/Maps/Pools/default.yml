@@ -1,14 +1,9 @@
 - type: gameMapPool
   id: DefaultMapPool
   maps:
-  - Bagel
   - Box
-  - Elkridge
-  - Marathon
   - Packed
   - Saltern
   - Plasma
-  - Exo
-  - Snowball
-  - Sushi
-  - Tram2
+  - Bramble
+  - roid_outpost
