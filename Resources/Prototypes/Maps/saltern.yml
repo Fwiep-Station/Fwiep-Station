@@ -43,6 +43,9 @@
             Scientist: [ 4, 4 ]
             ResearchAssistant: [ 2, 2 ] #intern, not counted
             #security (7)
+            FunkyCommandant: [ 1, 1 ]
+            FunkyLieutenant: [ 1, 1 ]
+            FunkyDispatcher: [ 1, 1 ]
             Warden: [ 1, 1 ]
             Detective: [ 1, 1 ]
             SecurityOfficer: [ 4, 4 ]

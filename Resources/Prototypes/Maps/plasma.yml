@@ -48,11 +48,15 @@
             Scientist: [ 4, 4 ]
             ResearchAssistant: [ 4, 4 ] #intern, not counted
             #security (9 - 11)
+            FunkyCommandant: [ 1, 1 ]
+            FunkyLieutenant: [ 1, 1 ]
+            FunkyDispatcher: [ 1, 1 ]
             Warden: [ 1, 1 ]
             SecurityOfficer: [ 6, 8 ]
             Detective: [ 1, 2 ] #good cop, bad cop
             SecurityCadet: [ 4, 4 ] #intern, not counted
             Lawyer: [ 1, 2 ]
+            CombativeEngineer: [ 1, 1 ]
             #supply (8 - 10)
             CargoTechnician: [ 4, 6 ]
             #civilian (3 - 4+)
