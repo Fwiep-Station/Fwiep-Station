@@ -4,14 +4,15 @@ meta:
   engineVersion: 296.0.1
   forkId: ""
   forkVersion: ""
-  time: 12/30/2026 19:33:19
-  entityCount: 11594
+  time: 01/01/2027 00:58:13
+  entityCount: 11593
 maps:
 - 658
 grids:
 - 31
 orphans: []
 nullspace:
+- 11517
 - 11567
 - 11568
 - 11569
@@ -39,7 +40,6 @@ nullspace:
 - 11591
 - 11592
 - 11593
-- 11594
 tilemap:
   0: Space
   41: FloorArcadeBlue
@@ -1476,6 +1476,7 @@ entities:
     - type: ExplosionAirtightGrid
     - type: ChunkContainer
       chunkEntities:
+      - 11517
       - 11567
       - 11568
       - 11569
@@ -1503,7 +1504,6 @@ entities:
       - 11591
       - 11592
       - 11593
-      - 11594
   - uid: 658
     components:
     - type: MetaData
@@ -4699,12 +4699,6 @@ entities:
       parent: 31
       rot: 1.5707963267948966 rad
       pos: -33.5,-16.5
-  - uid: 1756
-    components:
-    - type: Transform
-      parent: 31
-      rot: 1.5707963267948966 rad
-      pos: 17.5,12.5
   - uid: 3905
     components:
     - type: Transform
@@ -4958,13 +4952,6 @@ entities:
     - type: Transform
       parent: 31
       pos: 27.20631,21.76909
-- proto: BoxFlashbang
-  entities:
-  - uid: 9115
-    components:
-    - type: Transform
-      parent: 31
-      pos: -14.653477,16.079796
 - proto: BoxFolderBase
   entities:
   - uid: 10831
@@ -24438,18 +24425,6 @@ entities:
       parent: 31
       rot: 3.141592653589793 rad
       pos: -3.5,-2.5
-- proto: CheapRollerBed
-  entities:
-  - uid: 7252
-    components:
-    - type: Transform
-      parent: 31
-      pos: 24.47556,-5.97663
-  - uid: 7253
-    components:
-    - type: Transform
-      parent: 31
-      pos: 24.491184,-6.41413
 - proto: CheckerBoard
   entities:
   - uid: 10764
@@ -24497,7 +24472,7 @@ entities:
       pos: -21.49966,9.580566
 - proto: ChunkEntity
   entities:
-  - uid: 11567
+  - uid: 11517
     components:
     - type: ChunkEntity
       root: 31
@@ -24728,7 +24703,7 @@ entities:
             694: -3,-29
             695: -2,-29
             696: -1,-29
-  - uid: 11568
+  - uid: 11567
     components:
     - type: ChunkEntity
       root: 31
@@ -24824,7 +24799,7 @@ entities:
             518: 21,24
             519: 22,24
             521: 20,24
-  - uid: 11569
+  - uid: 11568
     components:
     - type: ChunkEntity
       root: 31
@@ -24913,7 +24888,7 @@ entities:
             angle: -1.5707963267948966 rad
           decals:
             465: -40,7
-  - uid: 11570
+  - uid: 11569
     components:
     - type: ChunkEntity
       root: 31
@@ -24994,7 +24969,7 @@ entities:
             color: '#DE3A3A96'
           decals:
             203: -19,5
-  - uid: 11571
+  - uid: 11570
     components:
     - type: ChunkEntity
       root: 31
@@ -25149,7 +25124,7 @@ entities:
             791: 27,10
             792: 27,9
             793: 27,8
-  - uid: 11572
+  - uid: 11571
     components:
     - type: ChunkEntity
       root: 31
@@ -25338,7 +25313,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             388: 49.003635,-25.832918
-  - uid: 11573
+  - uid: 11572
     components:
     - type: ChunkEntity
       root: 31
@@ -25479,7 +25454,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             327: 47.08176,-23.395418
-  - uid: 11574
+  - uid: 11573
     components:
     - type: ChunkEntity
       root: 31
@@ -25644,7 +25619,7 @@ entities:
             390: -1,16
             391: -1,17
             392: -1,18
-  - uid: 11575
+  - uid: 11574
     components:
     - type: ChunkEntity
       root: 31
@@ -25734,7 +25709,7 @@ entities:
             4: 4,25
             174: 0,28
             185: 4,23
-  - uid: 11576
+  - uid: 11575
     components:
     - type: ChunkEntity
       root: 31
@@ -25818,7 +25793,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             697: 0,-29
-  - uid: 11577
+  - uid: 11576
     components:
     - type: ChunkEntity
       root: 31
@@ -25955,7 +25930,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             828: 11,-12
-  - uid: 11578
+  - uid: 11577
     components:
     - type: ChunkEntity
       root: 31
@@ -26079,7 +26054,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             827: -42,-6
-  - uid: 11579
+  - uid: 11578
     components:
     - type: ChunkEntity
       root: 31
@@ -26134,7 +26109,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             618: -52,-12
-  - uid: 11580
+  - uid: 11579
     components:
     - type: ChunkEntity
       root: 31
@@ -26217,7 +26192,7 @@ entities:
           decals:
             579: -17,-31
             580: -17,-30
-  - uid: 11581
+  - uid: 11580
     components:
     - type: ChunkEntity
       root: 31
@@ -26243,7 +26218,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             559: -8,-33
-  - uid: 11582
+  - uid: 11581
     components:
     - type: ChunkEntity
       root: 31
@@ -26414,7 +26389,7 @@ entities:
           decals:
             117: -3,10
             206: -5,5
-  - uid: 11583
+  - uid: 11582
     components:
     - type: ChunkEntity
       root: 31
@@ -26509,7 +26484,7 @@ entities:
             278: 60,2
             279: 60,3
             280: 60,4
-  - uid: 11584
+  - uid: 11583
     components:
     - type: ChunkEntity
       root: 31
@@ -26628,7 +26603,7 @@ entities:
             681: 58,-4
             682: 59,-4
             683: 60,-4
-  - uid: 11585
+  - uid: 11584
     components:
     - type: ChunkEntity
       root: 31
@@ -26751,7 +26726,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             737: 20,-12
-  - uid: 11586
+  - uid: 11585
     components:
     - type: ChunkEntity
       root: 31
@@ -26775,7 +26750,7 @@ entities:
             733: 17,-18
             734: 18,-18
             735: 19,-18
-  - uid: 11587
+  - uid: 11586
     components:
     - type: ChunkEntity
       root: 31
@@ -26929,7 +26904,7 @@ entities:
             angle: 3.141592653589793 rad
           decals:
             307: 7,11
-  - uid: 11588
+  - uid: 11587
     components:
     - type: ChunkEntity
       root: 31
@@ -26953,7 +26928,7 @@ entities:
             cleanable: True
           decals:
             494: -24,-9
-  - uid: 11589
+  - uid: 11588
     components:
     - type: ChunkEntity
       root: 31
@@ -27088,7 +27063,7 @@ entities:
             815: 38,0
             816: 39,0
             817: 40,0
-  - uid: 11590
+  - uid: 11589
     components:
     - type: ChunkEntity
       root: 31
@@ -27125,7 +27100,7 @@ entities:
             color: '#EFB34196'
           decals:
             168: 35,-5
-  - uid: 11591
+  - uid: 11590
     components:
     - type: ChunkEntity
       root: 31
@@ -27140,7 +27115,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             393: -26,24
-  - uid: 11592
+  - uid: 11591
     components:
     - type: ChunkEntity
       root: 31
@@ -27165,7 +27140,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             834: 38,16
-  - uid: 11593
+  - uid: 11592
     components:
     - type: ChunkEntity
       root: 31
@@ -27196,7 +27171,7 @@ entities:
             650: -7,-6
             651: -6,-6
             652: -5,-6
-  - uid: 11594
+  - uid: 11593
     components:
     - type: ChunkEntity
       root: 31
@@ -33354,11 +33329,6 @@ entities:
     - type: Transform
       parent: 31
       pos: -12.5,-39.5
-  - uid: 7710
-    components:
-    - type: Transform
-      parent: 31
-      pos: 15.5,12.5
   - uid: 8492
     components:
     - type: Transform
@@ -34565,14 +34535,6 @@ entities:
     - type: Transform
       parent: 31
       pos: -0.47756696,-12.240095
-- proto: FlashlightSeclite
-  entities:
-  - uid: 9117
-    components:
-    - type: Transform
-      parent: 31
-      rot: -1.5707963267948966 rad
-      pos: -14.223138,16.03936
 - proto: FloodlightBroken
   entities:
   - uid: 9086
@@ -35050,6 +35012,76 @@ entities:
       parent: 31
       rot: 3.141592653589793 rad
       pos: 31.5,-5.5
+- proto: FunkyPunchCardRack
+  entities:
+  - uid: 2515
+    components:
+    - type: Transform
+      parent: 31
+      rot: -1.5707963267948966 rad
+      pos: 25.5,-5.5
+  - uid: 7252
+    components:
+    - type: Transform
+      parent: 31
+      pos: 16.5,13.5
+  - uid: 7710
+    components:
+    - type: Transform
+      parent: 31
+      rot: 3.141592653589793 rad
+      pos: -1.5,-7.5
+  - uid: 9529
+    components:
+    - type: Transform
+      parent: 31
+      pos: 34.5,1.5
+  - uid: 9883
+    components:
+    - type: Transform
+      parent: 31
+      pos: -14.5,17.5
+  - uid: 10477
+    components:
+    - type: Transform
+      parent: 31
+      rot: 3.141592653589793 rad
+      pos: -16.5,-28.5
+- proto: FunkyPunchClock
+  entities:
+  - uid: 2297
+    components:
+    - type: Transform
+      parent: 31
+      rot: 3.141592653589793 rad
+      pos: -15.5,-28.5
+  - uid: 7127
+    components:
+    - type: Transform
+      parent: 31
+      rot: -1.5707963267948966 rad
+      pos: 25.5,-6.5
+  - uid: 7342
+    components:
+    - type: Transform
+      parent: 31
+      pos: -15.5,15.5
+  - uid: 8420
+    components:
+    - type: Transform
+      parent: 31
+      rot: 3.141592653589793 rad
+      pos: -0.5,-7.5
+  - uid: 8908
+    components:
+    - type: Transform
+      parent: 31
+      pos: 15.5,13.5
+  - uid: 9115
+    components:
+    - type: Transform
+      parent: 31
+      pos: 32.5,1.5
 - proto: FuWeaponShotgunKammerer
   entities:
   - uid: 8072
@@ -46217,6 +46249,12 @@ entities:
     - type: Transform
       parent: 31
       pos: 44.5,-19.5
+  - uid: 1756
+    components:
+    - type: Transform
+      parent: 31
+      rot: 3.141592653589793 rad
+      pos: 17.5,12.5
   - uid: 1757
     components:
     - type: Transform
@@ -49329,12 +49367,6 @@ entities:
       parent: 31
       rot: 1.5707963267948966 rad
       pos: 16.5,-16.5
-  - uid: 9883
-    components:
-    - type: Transform
-      parent: 31
-      rot: -1.5707963267948966 rad
-      pos: 25.5,-5.5
   - uid: 9884
     components:
     - type: Transform
@@ -49379,11 +49411,6 @@ entities:
     - type: Transform
       parent: 31
       pos: -6.5,6.5
-  - uid: 8908
-    components:
-    - type: Transform
-      parent: 31
-      pos: -15.5,15.5
 - proto: IntercomService
   entities:
   - uid: 910
@@ -49404,12 +49431,6 @@ entities:
       parent: 31
       rot: 3.141592653589793 rad
       pos: -17.5,2.5
-  - uid: 9878
-    components:
-    - type: Transform
-      parent: 31
-      rot: 3.141592653589793 rad
-      pos: -2.5,-7.5
   - uid: 9885
     components:
     - type: Transform
@@ -51062,6 +51083,12 @@ entities:
       parent: 31
       rot: -1.5707963267948966 rad
       pos: 19.5,-12.5
+  - uid: 9117
+    components:
+    - type: Transform
+      parent: 31
+      rot: 3.141592653589793 rad
+      pos: -2.5,-6.5
   - uid: 11130
     components:
     - type: Transform
@@ -51432,12 +51459,6 @@ entities:
       parent: 31
       rot: 3.141592653589793 rad
       pos: -17.5,8.5
-  - uid: 11517
-    components:
-    - type: Transform
-      parent: 31
-      rot: 3.141592653589793 rad
-      pos: -0.5,-6.5
   - uid: 11518
     components:
     - type: Transform
@@ -51999,14 +52020,6 @@ entities:
     - type: Transform
       parent: 31
       pos: 35.5,7.5
-- proto: PosterContrabandBountyHunters
-  entities:
-  - uid: 7127
-    components:
-    - type: Transform
-      parent: 31
-      rot: -1.5707963267948966 rad
-      pos: 15.5,13.5
 - proto: PosterContrabandFreeDrone
   entities:
   - uid: 2411
@@ -52078,13 +52091,6 @@ entities:
     - type: Transform
       parent: 31
       pos: -31.5,-28.5
-- proto: PosterLegitAnatomyPoster
-  entities:
-  - uid: 7342
-    components:
-    - type: Transform
-      parent: 31
-      pos: 25.5,-6.5
 - proto: PosterLegitCarbonDioxide
   entities:
   - uid: 7690
@@ -52507,11 +52513,6 @@ entities:
     - type: Transform
       parent: 31
       pos: 18.5,17.5
-  - uid: 9528
-    components:
-    - type: Transform
-      parent: 31
-      pos: 34.5,0.5
   - uid: 10989
     components:
     - type: Transform
@@ -57450,16 +57451,6 @@ entities:
       pos: 61.5,0.5
 - proto: SignalButton
   entities:
-  - uid: 2515
-    components:
-    - type: Transform
-      parent: 31
-      pos: 16.5,13.5
-    - type: DeviceLinkSource
-      linkedPorts:
-        1756:
-        - - Pressed
-          - Toggle
   - uid: 4526
     components:
     - type: Transform
@@ -61206,11 +61197,6 @@ entities:
     - type: Transform
       parent: 31
       pos: 45.5,-2.5
-  - uid: 9529
-    components:
-    - type: Transform
-      parent: 31
-      pos: 34.5,0.5
   - uid: 9795
     components:
     - type: Transform
@@ -61346,6 +61332,13 @@ entities:
     - type: Transform
       parent: 31
       pos: -36.5,-29.5
+- proto: TableCounterMetal
+  entities:
+  - uid: 9878
+    components:
+    - type: Transform
+      parent: 31
+      pos: -14.5,15.5
 - proto: TableCounterWood
   entities:
   - uid: 2006
@@ -61508,12 +61501,6 @@ entities:
     - type: Transform
       parent: 31
       pos: 19.5,-20.5
-  - uid: 2297
-    components:
-    - type: Transform
-      parent: 31
-      rot: 1.5707963267948966 rad
-      pos: -14.5,15.5
   - uid: 2446
     components:
     - type: Transform
@@ -61575,12 +61562,6 @@ entities:
       parent: 31
       rot: 3.141592653589793 rad
       pos: 40.5,0.5
-  - uid: 8420
-    components:
-    - type: Transform
-      parent: 31
-      rot: 1.5707963267948966 rad
-      pos: -14.5,16.5
   - uid: 8798
     components:
     - type: Transform
@@ -71274,6 +71255,11 @@ entities:
     - type: Transform
       parent: 31
       pos: -2.5,7.5
+  - uid: 7253
+    components:
+    - type: Transform
+      parent: 31
+      pos: -14.5,15.5
   - uid: 8809
     components:
     - type: Transform
@@ -71281,12 +71267,6 @@ entities:
       pos: 2.5,31.5
     - type: Physics
       canCollide: False
-  - uid: 10477
-    components:
-    - type: Transform
-      parent: 31
-      rot: 1.5707963267948966 rad
-      pos: -14.5,15.5
 - proto: WeaponEnergyTurretCommand
   entities:
   - uid: 11552
@@ -71807,6 +71787,12 @@ entities:
     - type: Transform
       parent: 31
       pos: -7.5,-24.5
+  - uid: 9528
+    components:
+    - type: Transform
+      parent: 31
+      rot: 3.141592653589793 rad
+      pos: 17.5,12.5
   - uid: 9873
     components:
     - type: Transform
