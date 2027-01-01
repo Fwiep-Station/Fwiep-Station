@@ -2,7 +2,7 @@
   id: Packed
   mapName: 'Packed'
   mapPath: /Maps/_Funkystation/packed.yml
-  minPlayers: 3
+  minPlayers: 0
   maxPlayers: 55
   stations:
     Packed:
