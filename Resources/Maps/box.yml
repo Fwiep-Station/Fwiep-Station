@@ -4,7 +4,7 @@ meta:
   engineVersion: 296.0.1
   forkId: ""
   forkVersion: ""
-  time: 12/31/2026 16:40:25
+  time: 01/01/2027 00:48:23
   entityCount: 29092
 maps:
 - 780
@@ -8416,6 +8416,12 @@ entities:
     - type: Transform
       parent: 8364
       pos: 35.5,-21.5
+    - type: Door
+      state: Opening
+      secondsUntilStateChange: -424.53482
+    - type: DeviceLinkSource
+      lastSignals:
+        DoorStatus: True
   - uid: 5353
     components:
     - type: Transform
@@ -14996,13 +15002,6 @@ entities:
     - type: Transform
       parent: 8364
       pos: 74.5,12.5
-    - type: SpamEmitSound
-      enabled: False
-  - uid: 17027
-    components:
-    - type: Transform
-      parent: 8364
-      pos: 7.5,-51.5
     - type: SpamEmitSound
       enabled: False
 - proto: BodyBagFolded
@@ -61513,18 +61512,6 @@ entities:
       parent: 8364
       rot: 1.5707963267948966 rad
       pos: -3.5,-54.5
-  - uid: 17456
-    components:
-    - type: Transform
-      parent: 8364
-      rot: 3.141592653589793 rad
-      pos: 7.5,-52.5
-  - uid: 17599
-    components:
-    - type: Transform
-      parent: 8364
-      rot: 3.141592653589793 rad
-      pos: 6.5,-52.5
   - uid: 17784
     components:
     - type: Transform
@@ -78506,11 +78493,6 @@ entities:
     - type: Transform
       parent: 8364
       pos: 11.5,15.5
-  - uid: 6601
-    components:
-    - type: Transform
-      parent: 8364
-      pos: -2.5,41.5
   - uid: 6969
     components:
     - type: Transform
@@ -78532,12 +78514,6 @@ entities:
     - type: Transform
       parent: 8364
       pos: -10.5,-12.5
-  - uid: 8498
-    components:
-    - type: Transform
-      parent: 8364
-      rot: 3.141592653589793 rad
-      pos: -2.5,39.5
   - uid: 8659
     components:
     - type: Transform
@@ -79129,11 +79105,6 @@ entities:
       parent: 8364
       rot: 3.141592653589793 rad
       pos: -24.5,-71.5
-  - uid: 17457
-    components:
-    - type: Transform
-      parent: 8364
-      pos: 6.5,-51.5
   - uid: 17689
     components:
     - type: Transform
@@ -96015,6 +95986,75 @@ entities:
     - type: Transform
       parent: 8364
       pos: -37.41171,-48.284546
+- proto: FunkyPunchCardRack
+  entities:
+  - uid: 6601
+    components:
+    - type: Transform
+      parent: 8364
+      pos: 67.5,-20.5
+  - uid: 6772
+    components:
+    - type: Transform
+      parent: 8364
+      pos: 7.5,-50.5
+  - uid: 8498
+    components:
+    - type: Transform
+      parent: 8364
+      rot: 3.141592653589793 rad
+      pos: -27.5,-28.5
+  - uid: 17457
+    components:
+    - type: Transform
+      parent: 8364
+      pos: -2.5,42.5
+  - uid: 17599
+    components:
+    - type: Transform
+      parent: 8364
+      rot: 3.141592653589793 rad
+      pos: 30.5,-11.5
+  - uid: 26594
+    components:
+    - type: Transform
+      parent: 8364
+      rot: 3.141592653589793 rad
+      pos: 42.5,-29.5
+- proto: FunkyPunchClock
+  entities:
+  - uid: 7839
+    components:
+    - type: Transform
+      parent: 8364
+      rot: 3.141592653589793 rad
+      pos: 29.5,-11.5
+  - uid: 8497
+    components:
+    - type: Transform
+      parent: 8364
+      pos: 65.5,-20.5
+  - uid: 17027
+    components:
+    - type: Transform
+      parent: 8364
+      pos: 6.5,-50.5
+  - uid: 17456
+    components:
+    - type: Transform
+      parent: 8364
+      rot: 3.141592653589793 rad
+      pos: -26.5,-28.5
+  - uid: 21979
+    components:
+    - type: Transform
+      parent: 8364
+      pos: -1.5,42.5
+  - uid: 25763
+    components:
+    - type: Transform
+      parent: 8364
+      pos: 42.5,-26.5
 - proto: FuWeaponShotgunKammerer
   entities:
   - uid: 26308
@@ -137052,11 +137092,6 @@ entities:
       pos: -56.5,3.5
 - proto: LootSpawnerSecurityBasic
   entities:
-  - uid: 7839
-    components:
-    - type: Transform
-      parent: 8364
-      pos: -2.5,40.5
   - uid: 7916
     components:
     - type: Transform
@@ -140629,13 +140664,6 @@ entities:
     - type: Transform
       parent: 8364
       pos: 48.767952,1.7352862
-- proto: PlaqueAtmos
-  entities:
-  - uid: 6772
-    components:
-    - type: Transform
-      parent: 8364
-      pos: 6.5,-50.5
 - proto: PlasmaCanister
   entities:
   - uid: 152
@@ -141152,13 +141180,6 @@ entities:
     - type: Transform
       parent: 8364
       pos: 2.5,-50.5
-- proto: PosterLegitCarpMount
-  entities:
-  - uid: 26594
-    components:
-    - type: Transform
-      parent: 8364
-      pos: -27.5,-28.5
 - proto: PosterLegitCleanliness
   entities:
   - uid: 22273
@@ -145796,11 +145817,6 @@ entities:
       parent: 8364
       rot: 3.141592653589793 rad
       pos: -18.5,21.5
-  - uid: 25763
-    components:
-    - type: Transform
-      parent: 8364
-      pos: -1.5,41.5
   - uid: 25765
     components:
     - type: Transform
@@ -147568,11 +147584,6 @@ entities:
     - type: Transform
       parent: 8364
       pos: -2.5,-38.5
-  - uid: 21979
-    components:
-    - type: Transform
-      parent: 8364
-      pos: 30.5,-11.5
   - uid: 21982
     components:
     - type: Transform
@@ -162507,11 +162518,6 @@ entities:
     - type: Transform
       parent: 8364
       pos: 8.5,42.5
-  - uid: 8497
-    components:
-    - type: Transform
-      parent: 8364
-      pos: -2.5,40.5
   - uid: 8499
     components:
     - type: Transform
