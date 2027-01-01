@@ -6,7 +6,7 @@
   whitelisted: True
   requirements:
   - !type:RoleTimeRequirement
-    role: JobEngineer
+    role: JobStationEngineer
     time: 5h
   - !type:RoleTimeRequirement
     role: JobSecurityOfficer
